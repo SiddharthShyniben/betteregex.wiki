@@ -38,14 +38,14 @@ regex`
 `
 ```
 
-You can interpolate as usual:
+You can interpolate as usual. If you interpolate a regex, the source of the regex will be interpolated instead
 
 ```js
-// Note that you can't interpolate regexes for now. This will be fixed in a future release
-const someRegex = "abc.*"
+const someRegex = /abc.*/g
 
 regex`
     ${someRegex}
+    \d\s+ /* Normal stuff */
 `
 ```
 
